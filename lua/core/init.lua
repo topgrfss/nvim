@@ -1,0 +1,8 @@
+require("core.looks")
+require("core.mapping")
+require("core.lsp")
+require("core.treesitter")
+require("core.cmp")
+require("core.markdown")
+require("core.autopairs")
+require("core.comments")
